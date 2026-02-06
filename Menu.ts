@@ -100,9 +100,9 @@ export function main() {
 
 function sobre(): void {
     console.log("\n*****************************************************");
-    console.log("Projeto Desenvolvido por: ");
-    console.log("Rafael Antônio de Queiróz - rafaelproinfo@gmail.com");
-    console.log("github.com/rafaelq80");
+    console.log("Projeto Desenvolvido por: Samuel Arruda");
+    console.log("Email - arrudasamuel98@gmail.com");
+    console.log("github.com/junkjabberjaw");
     console.log("*****************************************************");
 }
 
